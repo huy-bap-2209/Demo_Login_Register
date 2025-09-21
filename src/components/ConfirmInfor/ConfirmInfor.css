@@ -1,0 +1,88 @@
+.confirm-infor-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.782);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.confirm-infor-container {
+  width: 500px;
+  background: rgba(255, 255, 255, 0.06); /* giống login */
+  color: rgb(255, 255, 255);
+  border-radius: 15px;
+  padding: 30px 40px;
+  box-shadow: 0 8px 30px rgb(176, 176, 176);
+  backdrop-filter: blur(12px);
+  animation: float 2s ease-in-out infinite alternate;
+}
+
+.confirm-infor-container h2 {
+  font-size: 26px;
+  text-align: center;
+  margin-bottom: 20px;
+  text-shadow: 0 0 10px #fff, 0 0 20px #ffffff, 0 0 30px #ffffff;
+}
+
+.confirm-infor-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 50px;
+}
+
+.confirm-infor-table th,
+.confirm-infor-table td {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 15px 25px;
+  text-align: left;
+  font-size: px;
+}
+
+.confirm-infor-table th {
+  background: rgba(255, 255, 255, 0.1);
+  text-shadow: 0 0 5px #fff;
+}
+
+.confirm-infor-table td {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.confirm-infor-container button {
+  width: 100%;
+  height: 45px;
+  background: white;
+  color: #333;
+  border-radius: 25px;
+  border: none;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgb(255, 255, 255);
+}
+
+.confirm-infor-container button:hover {
+  transform: scale(1.05) rotate(-1deg);
+  box-shadow: 0 6px 80px rgb(0, 0, 0), 0 0 10px rgb(0, 0, 0);
+}
+
+/* hiệu ứng float */
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  100% {
+    transform: translateY(-10px);
+  }
+}
+
+.confirm-infor-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}

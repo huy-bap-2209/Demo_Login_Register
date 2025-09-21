@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: url("/public/R.jpg ") no-repeat center center/cover;
+}
+
+input[type="checkbox"] {
+  cursor: pointer;
+}
+
+.login-register-container {
+  width: 420px;
+  background: rgba(255, 255, 255, 0.054); /* trong suốt nhẹ để nổi chữ */
+  color: white;
+  border-radius: 15px;
+  padding: 40px 50px;
+  box-shadow: 0 8px 30px rgb(0, 0, 0);
+  backdrop-filter: blur(10px);
+  animation: float 2s ease-in-out infinite alternate;
+}
+
+/* hiệu ứng float nhẹ */
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  100% {
+    transform: translateY(-10px);
+  }
+}
+
+.login-register-container h1 {
+  font-size: 38px;
+  text-align: center;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+  text-shadow: 0 0 10px #fff, 0 0 20px #ffffff, 0 0 30px #ffffff;
+}
+
+.login-register-container .login-register-input {
+  position: relative;
+  width: 100%;
+  height: 50px;
+  margin: 25px 0;
+}
+
+.login-register-input input {
+  width: 100%;
+  height: 100%;
+  color: white;
+  background: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 25px;
+  font-size: 16px;
+  padding: 0 20px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.login-register-input input:focus {
+  border-color: #ffffff;
+  box-shadow: 0 0 10px #ffffff, 0 0 20px #ffffff, 0 0 30px #ffffff;
+  background: rgba(62, 62, 62, 0.482);
+}
+
+.login-register-container .remember-forgot {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14.5px;
+  margin: -10px 0 15px;
+}
+
+.remember-forgot a {
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.remember-forgot a:hover {
+  color: #ffffff;
+  text-shadow: 0 0 5px #0048ff, 0 0 10px #1500ff;
+}
+
+.remember-forgot label input {
+  accent-color: white;
+  margin-right: 5px;
+}
+
+.login-register-container .btn {
+  width: 100%;
+  height: 50px;
+  background: white;
+  color: #333;
+  border-radius: 25px;
+  border: none;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgb(255, 255, 255);
+}
+
+.login-register-container .btn:hover {
+  transform: scale(1.05) rotate(-1deg);
+  box-shadow: 0 6px 80px rgb(0, 0, 0), 0 0 10px rgb(0, 0, 0);
+}
+
+.login-register-container .register-link {
+  font-size: 14.5px;
+  text-align: center;
+  margin: 20px 0 15px;
+}
+
+.register-link p span {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.register-link p span:hover {
+  color: #ffffff;
+  text-shadow: 0 0 5px #0d19ff, 0 0 10px #03cdfa;
+}
